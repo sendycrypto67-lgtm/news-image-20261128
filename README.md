@@ -17,7 +17,7 @@ A multi-story broadsheet, 41 stories from 30 regions, all verified against repor
 - Lead story, hero panel: Myanmar military jets strike a village school in Magway Region. At least 30 killed, including an infant and schoolchildren. A wedding venue was hit too.
 - Afghanistan: blast at an explosives depot beside a school in Kunar kills 10 students, over 100 hurt, mostly children.
 - Ukraine: Russia says it downed a near-record 1,246 Ukrainian drones overnight, more than 400 aimed at Moscow.
-- USA: regulators shut Indiana's United Fidelity Bank, the biggest US bank failure since 2024, cost $1.83bn. First Citizens takes over the deposits.
+- USA: regulators shut Indiana's United Fidelity Bank on Friday 27 Nov, the biggest US bank failure since 2024, cost $1.83bn. First Citizens takes over the deposits.
 - USA: the postponed 100th Macy's Thanksgiving parade is held on Saturday, 100 balloons, 1,000 clowns, LL Cool J and Gloria Gaynor.
 - Gaza: Israeli strike outside a Gaza City clinic kills two MSF staff late Friday 27 Nov. MSF toll now 17.
 - Gulf: Saudi defences stop a Houthi cruise missile aimed at Riyadh, the third weapon type in 72 hours.
@@ -34,7 +34,7 @@ The pictures are drawn illustrations, labelled as such in the image, not photogr
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Writes `out/entry.png`, a 1024 by 1024 image, 307,132 bytes. Node 22, standard library only, no network. Two runs produce byte-identical output (md5 b00a648dde82d044b3991df4781f2c6c).
+Writes `out/entry.png`, a 1024 by 1024 image, 307,054 bytes. Node 22, standard library only, no network. Two runs produce byte-identical output (md5 90c251973d006ef8c28bb06c6f99322f).
 
 ## License
 
